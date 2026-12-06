@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms meerkat_sentinel_swarm_reentrancy_blocked
+#print axioms meerkat_sentinel_swarm_underpaid_rejected
+#print axioms meerkat_sentinel_swarm_zero_owner_rejected
+#print axioms meerkat_sentinel_swarm_mint_preserves_cap
+#print axioms meerkat_sentinel_swarm_mint_conserves_supply_diff
+end LeanVerify
